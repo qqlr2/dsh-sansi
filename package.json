@@ -1,0 +1,31 @@
+{
+  "name": "dsh-sansi",
+  "version": "1.0.1",
+  "description": "三思 · A Bash and file-operation guard for DeepSeek Harness (dsh)",
+  "license": "MIT",
+  "repository": "github:qqlr2/dsh-sansi",
+  "engines": {
+    "node": ">=24.9.0",
+    "dsh": "0.2.2-rc.5"
+  },
+  "scripts": {
+    "test": "node test.mjs",
+    "preview": "node preview.mjs"
+  },
+  "private": true,
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "web-tree-sitter": "0.25.10",
+    "tree-sitter-bash": "0.25.1"
+  }
+}
